@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.rapido.app.UberRapidoApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.079 s - in com.rapido.app.UberRapidoApplicationTests

@@ -1,0 +1,5 @@
+# Created at 2025-11-16T01:05:36.770
+Boot Manifest-JAR contains absolute paths in classpath 'F:\uber-rapido-backend\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
